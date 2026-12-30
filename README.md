@@ -103,6 +103,7 @@ Mini-games, interactive glasses, fake PDF readers, and small Easter eggs.
 - [**Ish Singh — Wolfie’s Folio**](https://ishsingh.co) — A fanned 3D deck of project cards watched over by an animated pixel-art wolf companion ("wolfie"). ([preview](https://personalsites.design/site/ish-singh))
 - [**Cenker Gültekin — Film Collage**](https://cenker.dev) — Mixed-media torn paper & filmstrip collage portrait opened with yellow cinema subtitles ("merhaba"). ([preview](https://personalsites.design/site/cenker-dev))
 - [**Aina Kanatkyzy — Messy Canvas**](https://desaina.co) — A playfully "messy" studio table scattering dozens of tiny floating project windows across open space. ([preview](https://personalsites.design/site/aina-desaina))
+- [**Kartik Jain — Kartik’s World**](https://jkartik.in) by Kartik Jain — Pages change behind a wave of ink, and a submarine button dives down the page past a whale.
 
 ## Designer
 
